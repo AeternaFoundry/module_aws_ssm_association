@@ -85,7 +85,7 @@ EOT
         v.document_version == null || (can(regex("^([$]LATEST|[$]DEFAULT|^[1-9][0-9]*$)$", v.document_version)))
       )
     ])
-    error_message = ""
+    error_message = "must match ^([$]LATEST|[$]DEFAULT|^[1-9][0-9]*$)$"
   }
   validation {
     condition = alltrue([
